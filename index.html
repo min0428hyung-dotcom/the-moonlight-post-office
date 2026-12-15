@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Free Activity Sheets · The Moonlight Post Office (Ages 4–7)</title>
+<meta name="description" content="Three free printable activity sheets for The Moonlight Post Office by M. H. Choi — a read, trace and color picture book for ages 4–7. No signup required.">
+<meta name="theme-color" content="#141B2D">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://min0428hyung-dotcom.github.io/the-moonlight-post-office/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://min0428hyung-dotcom.github.io/the-moonlight-post-office/">
+<meta property="og:title" content="Free Activity Sheets · The Moonlight Post Office">
+<meta property="og:description" content="A gentle picture book for ages 4–7, plus three free printables: a maze, a color-and-cut mailbox, and a first postcard.">
+<meta property="og:image" content="https://min0428hyung-dotcom.github.io/the-moonlight-post-office/assets/og-image.png">
+<meta property="og:image:alt" content="The Moonlight Post Office — free activity sheets for ages 4–7">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Activity Sheets · The Moonlight Post Office">
+<meta name="twitter:description" content="Read · Trace · Color. Three free printables for ages 4–7 — no signup required.">
+<meta name="twitter:image" content="https://min0428hyung-dotcom.github.io/the-moonlight-post-office/assets/og-image.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/display-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/nunito-body.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "The Moonlight Post Office",
+  "author": { "@type": "Person", "name": "M. H. Choi" },
+  "illustrator": { "@type": "Person", "name": "M. H. Choi" },
+  "bookFormat": "https://schema.org/Paperback",
+  "numberOfPages": 24,
+  "typicalAgeRange": "4-7",
+  "inLanguage": "en",
+  "isbn": "979-8148640950",
+  "offers": {
+    "@type": "Offer",
+    "price": "9.99",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://www.amazon.com/dp/B0HV9LGKL3"
+  }
+}
+</script>
+<style>
+  @font-face{
+    font-family:"Storybook Serif";
+    src:url("assets/fonts/display-serif.woff2") format("woff2");
+    font-weight:400 900;
+    font-style:normal;
+    font-display:swap;
+  }
+  @font-face{
+    font-family:"Nunito";
+    src:url("assets/fonts/nunito-body.woff2") format("woff2");
+    font-weight:200 900;
+    font-style:normal;
+    font-display:swap;
+  }
+
+  /* ---------- design tokens (mobile first) ---------- */
+  :root{
+    --navy:#141B2D;
+    --navy-soft:#1B2440;
+    --cream:#FAF6EE;
+    --cream-2:#F3EDE0;
+    --gold:#E6B85C;
+    --gold-soft:#F0CB8A;
+    --ink:#1A2135;
+    --body:#3D4558;
+    --muted:#6B7385;
+    --line:rgba(20,27,45,.12);
+    --serif:"Storybook Serif","Iowan Old Style",Palatino,Georgia,"Times New Roman",serif;
+    --sans:"Nunito",-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;
+    --pad:20px;
+    --max:1120px;
+    --hero-cols:1fr;
+    --sheet-cols:1fr;
+    --sheet-card-flow:row;
+    --thumb-w:112px;
+    --about-cols:1fr;
+    --gift-cols:1fr;
+    --art-w:min(56vw,208px);
+    --radius:20px;
+  }
+  /* tablet: two printable cards side by side, everything else still stacked */
+  @media (min-width:640px){
+    :root{
+      --pad:28px;
+      --sheet-cols:repeat(2,minmax(0,1fr));
+      --sheet-card-flow:column;
+      --thumb-w:100%;
+      --art-w:min(46vw,240px);
+    }
+  }
+  @media (min-width:900px){
+    :root{
+      --pad:32px;
+      --hero-cols:1.02fr .98fr;
+      --sheet-cols:repeat(3,minmax(0,1fr));
+      --sheet-card-flow:column;
+      --thumb-w:100%;
+      --about-cols:1.1fr .9fr;
+      --gift-cols:1.35fr .65fr;
+      --art-w:min(100%,420px);
+      --radius:22px;
+    }
+  }
+  /* the same wide set, applied when the page is marked wide (desktop / wide screens) */
+  html[data-wide]{
+    --pad:32px;
+    --hero-cols:1.02fr .98fr;
+    --sheet-cols:repeat(3,minmax(0,1fr));
+    --sheet-card-flow:column;
+    --thumb-w:100%;
+    --about-cols:1.1fr .9fr;
+    --gift-cols:1.35fr .65fr;
+    --art-w:min(100%,420px);
+    --radius:22px;
+  }
+  /* no-JS safety: a narrow screen keeps the mobile layout even if the attribute is in the source */
+  @media (max-width:899px){
+    html[data-wide]{
+      --pad:20px;
+      --hero-cols:1fr;
+      --sheet-cols:1fr;
+      --sheet-card-flow:row;
+      --thumb-w:112px;
+      --about-cols:1fr;
+      --gift-cols:1fr;
+      --art-w:min(56vw,208px);
+      --radius:20px;
+    }
+  }
+
+  /* ---------- base ---------- */
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--body);
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.62;
+    font-weight:400;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+  .skip{
+    position:absolute;left:8px;top:-60px;z-index:20;background:var(--gold);color:#20180A;
+    padding:10px 16px;border-radius:10px;font-weight:800;text-decoration:none;transition:top .15s;
+  }
+  .skip:focus{top:8px}
+  .wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--pad)}
+  .serif{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;line-height:1.08}
+
+  /* ---------- hero ---------- */
+  .hero{position:relative;overflow:hidden;background:var(--navy);color:var(--cream);isolation:isolate}
+  .hero::before{
+    content:"";position:absolute;inset:0;z-index:-2;
+    background-image:url("assets/stars.svg");
+    background-size:cover;background-position:center top;
+    opacity:.85;
+  }
+  .hero::after{
+    content:"";position:absolute;z-index:-1;
+    width:min(90vw,760px);aspect-ratio:1;right:-18%;top:-32%;
+    background:radial-gradient(circle,rgba(230,184,92,.14),rgba(230,184,92,0) 62%);
+    pointer-events:none;
+  }
+  .hero__inner{
+    max-width:var(--max);margin-inline:auto;
+    padding:calc(18px + env(safe-area-inset-top)) var(--pad) 46px;
+    display:grid;gap:28px;grid-template-columns:var(--hero-cols);align-items:center;
+  }
+  .brand{display:flex;align-items:center;gap:9px;margin:0 0 26px}
+  .brand__mark{width:20px;height:20px;color:var(--gold);flex:none}
+  .brand__name{
+    font-size:11.5px;font-weight:800;letter-spacing:.19em;text-transform:uppercase;color:#C7CEE1;
+  }
+  .eyebrow{
+    margin:0 0 12px;font-size:11.5px;font-weight:800;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--gold);
+  }
+  h1{
+    margin:0;font-family:var(--serif);font-weight:600;
+    font-size:clamp(38px,9.4vw,66px);line-height:1.06;letter-spacing:-.015em;color:var(--cream);
+  }
+  .lead{margin:16px 0 0;font-size:15.5px;line-height:1.58;color:#C4CBDB;max-width:48ch}
+  .pills{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+  .pills li{
+    font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--gold-soft);border:1px solid rgba(230,184,92,.38);
+    border-radius:999px;padding:5px 11px;
+  }
+  .cta-row{display:flex;flex-direction:column;gap:10px;margin:26px 0 0}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:56px;padding:0 22px;border-radius:15px;
+    font-family:var(--sans);font-weight:800;font-size:16.5px;line-height:1.2;
+    text-decoration:none;border:0;cursor:pointer;transition:transform .12s ease,filter .12s ease,background .12s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn--primary{
+    background:linear-gradient(180deg,var(--gold-soft),var(--gold));
+    color:#241B07;box-shadow:0 10px 26px rgba(230,184,92,.26),inset 0 1px 0 rgba(255,255,255,.5);
+  }
+  .btn--primary:hover{filter:brightness(1.05)}
+  .btn--primary .btn__sub{font-weight:700;opacity:.72;font-size:15px}
+  .btn--ghost{
+    background:rgba(250,246,238,.06);color:var(--cream);
+    border:1.5px solid rgba(250,246,238,.30);font-weight:700;
+  }
+  .btn--ghost:hover{background:rgba(250,246,238,.12)}
+  .hero__note{
+    margin:16px 0 0;font-size:12.5px;color:#98A1B7;display:flex;align-items:flex-start;gap:7px;
+  }
+  .hero__note svg{width:14px;height:14px;flex:none;margin-top:3px;color:var(--gold)}
+  .hero__art{justify-self:center;width:var(--art-w);max-width:100%}
+  .hero__art img{width:100%;height:auto;filter:drop-shadow(0 26px 48px rgba(0,0,0,.42))}
+  .gift .hero__art img{filter:drop-shadow(0 14px 28px rgba(20,27,45,.16))}
+
+  /* ---------- section furniture ---------- */
+  .section{padding-block:52px}
+  @media (min-width:900px){ .section{padding-block:66px} }
+  .kicker{
+    margin:0;font-size:11.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:#A7853F;
+  }
+  h2{
+    margin:.34em 0 0;font-family:var(--serif);font-weight:600;
+    font-size:clamp(26px,6.2vw,40px);line-height:1.16;letter-spacing:-.012em;color:var(--ink);
+  }
+  .section__sub{margin:14px 0 0;max-width:60ch;color:var(--muted);font-size:15.5px}
+
+  /* ---------- activity sheet cards ---------- */
+  #sheets{scroll-margin-top:20px}
+  .sheet-grid{display:grid;gap:16px;grid-template-columns:var(--sheet-cols);margin-top:28px;align-items:stretch}
+  /* tablet: the third sheet gets the full row instead of a lonely half-cell */
+  @media (min-width:640px) and (max-width:899px){
+    .sheet-card:last-child{grid-column:1 / -1;flex-direction:row;align-items:flex-start;gap:18px}
+    .sheet-card:last-child .sheet-card__thumb{flex:0 0 168px;width:168px}
+  }
+  .sheet-card{
+    display:flex;flex-direction:var(--sheet-card-flow);gap:14px;
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:14px;box-shadow:0 12px 30px rgba(20,27,45,.055);
+  }
+  .sheet-card__thumb{
+    flex:0 0 auto;width:var(--thumb-w);align-self:flex-start;
+    background:var(--cream-2);border-radius:12px;padding:6px;
+    box-shadow:inset 0 0 0 1px rgba(20,27,45,.07);
+  }
+  .sheet-card__thumb img{width:100%;border-radius:7px;aspect-ratio:8.5/11;object-fit:contain;object-position:top}
+  .sheet-card__body{display:flex;flex-direction:column;min-width:0}
+  .sheet-card h3{
+    margin:0;font-family:var(--serif);font-weight:600;font-size:20px;line-height:1.16;
+    letter-spacing:-.01em;color:var(--ink);
+  }
+  .sheet-card p{margin:7px 0 0;font-size:14.4px;line-height:1.55;color:var(--body)}
+  .sheet-meta{
+    display:flex;flex-wrap:wrap;gap:6px;margin:11px 0 0;padding:0;list-style:none;
+  }
+  .sheet-meta li{
+    font-size:10.8px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+    color:#7A6242;background:rgba(230,184,92,.16);border-radius:6px;padding:3px 7px;
+  }
+  .section__foot{margin:20px 0 0;font-size:13px;color:var(--muted)}
+  .sheet-card__foot{margin-top:auto;padding-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+  .dl{
+    display:inline-flex;align-items:center;gap:8px;
+    min-height:44px;padding:0 15px;border-radius:11px;text-decoration:none;
+    font-weight:800;font-size:14.5px;color:#20180A;
+    background:rgba(230,184,92,.22);border:1px solid rgba(230,184,92,.62);
+    transition:background .12s ease;
+  }
+  .dl:hover{background:rgba(230,184,92,.36)}
+  .dl svg{width:16px;height:16px;flex:none}
+  .dl__size{font-size:11.5px;font-weight:700;color:var(--muted)}
+
+  /* ---------- the book ---------- */
+  .book{position:relative;overflow:hidden;background:var(--navy);color:var(--cream);isolation:isolate}
+  .book::before{
+    content:"";position:absolute;inset:0;z-index:-2;
+    background-image:url("assets/stars.svg");background-size:cover;background-position:center bottom;
+    opacity:.5;
+  }
+  .book__inner{
+    display:grid;gap:30px;grid-template-columns:var(--about-cols);align-items:center;
+    max-width:var(--max);margin-inline:auto;padding:56px var(--pad);
+  }
+  .book h2{color:var(--cream)}
+  .book .kicker{color:var(--gold)}
+  .book__lead{margin:14px 0 0;color:#C2C9DA;font-size:16px;max-width:52ch}
+  .steps{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:16px}
+  .step{display:grid;grid-template-columns:32px 1fr;gap:13px;align-items:start}
+  .step__num{
+    width:32px;height:32px;border-radius:50%;display:grid;place-items:center;
+    font-size:13px;font-weight:800;color:var(--gold);
+    border:1px solid rgba(230,184,92,.45);background:rgba(230,184,92,.08);
+  }
+  .step h3{margin:0;font-family:var(--sans);font-size:15.5px;font-weight:800;color:var(--cream);letter-spacing:.01em}
+  .step p{margin:3px 0 0;font-size:14.4px;color:#AEB6CA;line-height:1.55}
+  .facts{
+    background:rgba(250,246,238,.055);border:1px solid rgba(250,246,238,.14);
+    border-radius:var(--radius);padding:20px 22px;
+  }
+  .facts h3{
+    margin:0 0 4px;font-family:var(--serif);font-weight:600;font-size:19px;color:var(--cream);
+  }
+  .facts dl{margin:14px 0 0;display:grid;gap:0}
+  .facts .row{
+    display:flex;justify-content:space-between;gap:14px;padding:10px 0;
+    border-top:1px solid rgba(250,246,238,.10);font-size:14px;
+  }
+  .facts .row:first-child{border-top:0}
+  .facts dt{color:#98A1B7;font-weight:700}
+  .facts dd{margin:0;color:var(--cream);font-weight:800;text-align:right}
+  .facts .price{color:var(--gold)}
+  .facts .btn{margin-top:16px;width:100%;min-height:50px;font-size:15.5px}
+
+  /* ---------- gift band ---------- */
+  .gift{padding-block:56px}
+  .gift__card{
+    display:grid;gap:22px;grid-template-columns:var(--gift-cols);align-items:center;
+    background:#fff;border:1px solid rgba(230,184,92,.55);border-radius:26px;
+    padding:26px;box-shadow:0 18px 44px rgba(20,27,45,.09);
+  }
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;
+    color:#6F5216;background:rgba(230,184,92,.24);border-radius:999px;padding:7px 13px;
+  }
+  .badge svg{width:13px;height:13px;flex:none;color:#A7853F}
+  .gift h2{font-size:clamp(24px,5.8vw,34px);margin-top:16px}
+  .gift p{margin:12px 0 0;color:var(--muted);font-size:15px;max-width:52ch}
+  .gift .cta-row{margin-top:22px}
+
+  /* ---------- footer ---------- */
+  .footer{background:var(--navy);color:#8E97AC;padding:34px 0 calc(38px + env(safe-area-inset-bottom))}
+  .footer__top{display:flex;flex-wrap:wrap;align-items:center;gap:10px;justify-content:space-between}
+  .footer__brand{display:flex;align-items:center;gap:9px;color:var(--cream);font-family:var(--serif);font-size:16px;font-weight:600}
+  .footer__brand svg{width:18px;height:18px;color:var(--gold);flex:none}
+  .footer__links{display:flex;flex-wrap:wrap;gap:16px;font-size:13.5px;font-weight:700}
+  .footer__links a{color:#C2C9DA;text-decoration:none;border-bottom:1px solid rgba(194,201,218,.35);padding-bottom:1px}
+  .footer__links a:hover{color:var(--gold);border-color:var(--gold)}
+  .footer__note{margin:18px 0 0;font-size:12px;line-height:1.6;color:#7B849C;max-width:70ch}
+  .footer__note a{color:#A9B2C6}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *{transition:none!important;animation:none!important}
+  }
+</style>
+<script>
+  /* Mobile first: the wide layout is on by default only for wide viewports. */
+  (function(){
+    var mq = window.matchMedia("(min-width: 900px)");
+    function sync(){ document.documentElement.toggleAttribute("data-wide", mq.matches); }
+    sync();
+    if (mq.addEventListener) mq.addEventListener("change", sync);
+    else if (mq.addListener) mq.addListener(sync);
+  })();
+</script>
+</head>
+<body>
+<a class="skip" href="#sheets">Skip to the free printables</a>
+
+<header class="hero">
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="brand">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M41.5 16a17.5 17.5 0 1 0 0 32 21 21 0 0 1 0-32z" fill="currentColor"/></svg>
+        <span class="brand__name">The Moonlight Post Office</span>
+      </p>
+      <p class="eyebrow">Picture book · Ages 4–7</p>
+      <h1>The Moonlight<br>Post Office</h1>
+      <p class="lead">A small fox, one letter for the moon, and a gentle bedtime read-aloud that turns into tracing, coloring and postcards you make together.</p>
+      <ul class="pills" aria-label="What you do inside the book">
+        <li>Read</li>
+        <li>Trace</li>
+        <li>Color</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn--primary" href="https://www.amazon.com/dp/B0HV9LGKL3" target="_blank" rel="noopener">
+          Get the Paperback on Amazon <span class="btn__sub">$9.99</span>
+        </a>
+        <a class="btn btn--ghost" href="#sheets">Print the free activity sheets</a>
+      </div>
+      <p class="hero__note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>
+        Screen-free holiday activity for ages 4–7 · No signup required
+      </p>
+    </div>
+    <div class="hero__art">
+      <img src="assets/hero-pip.png" width="520" height="520" fetchpriority="high"
+           alt="Pip the fox, mail bag over the shoulder, walking a flower-lined path under a big tree.">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="section wrap" id="sheets">
+    <p class="kicker">Free printables</p>
+    <h2>Three activity sheets, ready to print</h2>
+    <p class="section__sub">No email, no signup, no watermark. Open a PDF and print it — one sheet is enough for a quiet afternoon. Made for US Letter; choose “Fit to page” on A4.</p>
+
+    <div class="sheet-grid">
+      <article class="sheet-card">
+        <div class="sheet-card__thumb">
+          <img src="assets/preview-01.png" width="720" height="932" loading="lazy" decoding="async"
+               alt="Activity sheet one: a fox maze leading to a crescent mailbox, with five words to trace — fox, moon, mail, star, wish.">
+        </div>
+        <div class="sheet-card__body">
+          <h3>Pip’s Moonlight Maze</h3>
+          <p>Find the one path up the hill to the mailbox, then trace five first words: fox, moon, mail, star and wish.</p>
+          <ul class="sheet-meta">
+            <li>1 page</li>
+            <li>Maze + tracing</li>
+          </ul>
+          <div class="sheet-card__foot">
+            <a class="dl" href="assets/01-pips-moonlight-word-trace-and-maze.pdf" download="Pips-Moonlight-Maze.pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M4.5 19.5h15"/></svg>
+              Download PDF
+            </a>
+            <span class="dl__size">388 KB</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="sheet-card">
+        <div class="sheet-card__thumb">
+          <img src="assets/preview-02.png" width="720" height="932" loading="lazy" decoding="async"
+               alt="Activity sheet two: a crescent-moon mailbox standing on a wooden post, with two tiny envelopes to color, cut and glue.">
+        </div>
+        <div class="sheet-card__body">
+          <h3>Pip’s Crescent Mailbox</h3>
+          <p>Color the mailbox and two tiny envelopes, cut along the dashed lines, fold and glue, then tuck a note inside.</p>
+          <ul class="sheet-meta">
+            <li>1 page</li>
+            <li>Color, cut &amp; glue</li>
+          </ul>
+          <div class="sheet-card__foot">
+            <a class="dl" href="assets/02-pip-and-moon-mailbox-color-and-cut.pdf" download="Pips-Crescent-Mailbox.pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M4.5 19.5h15"/></svg>
+              Download PDF
+            </a>
+            <span class="dl__size">309 KB</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="sheet-card">
+        <div class="sheet-card__thumb">
+          <img src="assets/preview-03.png" width="720" height="932" loading="lazy" decoding="async"
+               alt="Activity sheet three: a Hello postcard to draw on, with a stamp box, a For line, and a space to design your own moon-post stamp.">
+        </div>
+        <div class="sheet-card__body">
+          <h3>My First Hello Postcard</h3>
+          <p>Draw a picture on the front, write a first message on the back, and design your own moon-post stamp.</p>
+          <ul class="sheet-meta">
+            <li>2 pages</li>
+            <li>Draw &amp; write</li>
+          </ul>
+          <div class="sheet-card__foot">
+            <a class="dl" href="assets/03-my-first-hello-postcard.pdf" download="My-First-Hello-Postcard.pdf">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M4.5 19.5h15"/></svg>
+              Download PDF
+            </a>
+            <span class="dl__size">542 KB</span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="section__foot">On a phone the PDF opens in your browser’s viewer — tap Share, then Print or Save to Files.</p>
+  </section>
+
+  <section class="book">
+    <div class="book__inner">
+      <div>
+        <p class="kicker">The book</p>
+        <h2>Twenty-four pages, one small step at a time</h2>
+        <p class="book__lead">Every spread pairs a short line to read together with letters to trace and a picture to color, so a child closes the book feeling like a reader — not a student.</p>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__num" aria-hidden="true">1</span>
+            <div>
+              <h3>Read the line</h3>
+              <p>One short sentence a page. Read it aloud, then let them read it back to you.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">2</span>
+            <div>
+              <h3>Trace the letters</h3>
+              <p>Big dotted letters in the story’s own words — fox, moon, mail — for little hands and fat pencils.</p>
+            </div>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">3</span>
+            <div>
+              <h3>Color the picture</h3>
+              <p>A ready-to-color illustration on the same page, so the story stays in their hands.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <aside class="facts">
+        <h3>The Moonlight Post Office</h3>
+        <p style="margin:0;font-size:13.5px;color:#AEB6CA">Written and illustrated by M. H. Choi</p>
+        <dl>
+          <div class="row"><dt>Format</dt><dd>Paperback</dd></div>
+          <div class="row"><dt>Pages</dt><dd>24</dd></div>
+          <div class="row"><dt>Reading age</dt><dd>4–7 years</dd></div>
+          <div class="row"><dt>Price</dt><dd class="price">$9.99</dd></div>
+        </dl>
+        <a class="btn btn--primary" href="https://www.amazon.com/dp/B0HV9LGKL3" target="_blank" rel="noopener">See it on Amazon</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="gift wrap">
+    <div class="gift__card">
+      <div>
+        <p class="badge">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2.6l2.4 6.3 6.7.4-5.2 4.3 1.7 6.5L12 16.6 6.4 20.1l1.7-6.5L2.9 9.3l6.7-.4z"/></svg>
+          Screen-free holiday activity · Ages 4–7 · No signup required
+        </p>
+        <h2>A quiet gift that keeps them busy until dinner</h2>
+        <p>One paperback and three printed sheets is a whole afternoon: a story to read, letters to trace, a mailbox to build and a postcard to send to grandma. Nothing to charge, nothing to sign up for.</p>
+        <div class="cta-row">
+          <a class="btn btn--primary" href="https://www.amazon.com/dp/B0HV9LGKL3" target="_blank" rel="noopener">
+            Get the Paperback on Amazon <span class="btn__sub">$9.99</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero__art" style="justify-self:center">
+        <img src="assets/hero-pip.png" width="520" height="520" loading="lazy" decoding="async"
+             alt="" aria-hidden="true">
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <p class="footer__brand">
+        <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M41.5 16a17.5 17.5 0 1 0 0 32 21 21 0 0 1 0-32z" fill="currentColor"/></svg>
+        The Moonlight Post Office
+      </p>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="https://www.amazon.com/dp/B0HV9LGKL3" target="_blank" rel="noopener">Amazon</a>
+        <a href="#sheets">Free printables</a>
+      </nav>
+    </div>
+    <p class="footer__note">
+      Written and illustrated by M. H. Choi · Illustrations created with AI assistance, then refined by the author.<br>
+      © 2026 M. H. Choi. Printable activity sheets are free to download, print and share for home or classroom use; please do not resell them.
+    </p>
+  </div>
+</footer>
+</body>
+</html>
